@@ -12,7 +12,7 @@ const HeroScene = dynamic(() => import("@/components/three/HeroScene"), {
 
 export default function Hero() {
   return (
-    <section className="relative h-[100svh] min-h-[640px] w-full overflow-hidden bg-ink">
+    <section className="relative min-h-[max(100svh,640px)] w-full overflow-hidden bg-ink">
       <div
         className="absolute inset-0"
         style={{
@@ -24,7 +24,7 @@ export default function Hero() {
 
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink/10 via-transparent to-ink" />
 
-      <div className="relative z-10 h-full flex flex-col justify-end">
+      <div className="relative z-10 min-h-[max(100svh,640px)] flex flex-col justify-end pt-28 md:pt-32">
         <div className="container-x pb-16 md:pb-24">
           <motion.span
             initial={{ opacity: 0, y: 14 }}
